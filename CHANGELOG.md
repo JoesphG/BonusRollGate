@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.7
+
+### Changed
+
+- Updated AceDB-3.0 to revision 40 for character profile handling.
+
 ## 1.2.6
 
 ### Changed
