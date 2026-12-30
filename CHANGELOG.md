@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.6
+
+### Changed
+
+- Added World of Warcraft 12.1.7 support (Interface 120107).
+
 ## 1.2.5
 
 ### Fixed
